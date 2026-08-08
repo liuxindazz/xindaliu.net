@@ -1,0 +1,61 @@
+---
+import type { Publication } from '../lib/data';
+
+interface Props {
+  publication: Publication;
+  compact?: boolean;
+}
+
+const { publication, compact = false } = Astro.props;
+
+const isMe = (name: string) => name === 'Xinda Liu' || name === '刘鑫达';
+---
+
+<article
+  class:list={['publication-card', compact && 'publication-card--compact']}
+  data-publication
+  data-year={publication.year}
+  data-search={`${publication.title} ${publication.authors.map((author) => author.name).join(' ')}`.toLowerCase()}
+>
+  <div class="publication-visual">
+    {publication.thumbnail ? (
+      publication.paper_url ? (
+        <a href={publication.paper_url} target="_blank" rel="noopener" class="thumbnail-link" aria-label={`Open ${publication.title} PDF`}>
+          <img src={publication.thumbnail} alt={`${publication.title} thumbnail`} width="640" height="400" loading="lazy" />
+        </a>
+      ) : (
+        <img src={publication.thumbnail} alt={`${publication.title} thumbnail`} width="640" height="400" loading="lazy" />
+      )
+    ) : (
+      <div class="paper-placeholder">
+        <span>PAPER</span>
+        <strong>{publication.year}</strong>
+      </div>
+    )}
+  </div>
+
+  <div class="publication-content">
+    <div class="publication-kicker"><span>{publication.venue}</span><time>{publication.year}</time></div>
+    <h3>{publication.title}</h3>
+    <p class="authors">
+      {publication.authors.map((author, index) => (
+        <><span class:list={[isMe(author.name) && 'profile-author']}>{author.name}</span>{author.corresponding_author && <sup class="corresponding-mark" title="Corresponding Author" aria-label="Corresponding Author">✉</sup>}{index < publication.authors.length - 1 && ', '}</>
+      ))}
+    </p>
+    {!compact && (
+      <div class="publication-actions" aria-label="Publication resources">
+        {publication.paper_url && <a href={publication.paper_url} target="_blank" rel="noopener">PDF</a>}
+        {publication.video_url && <a href={publication.video_url} target="_blank" rel="noopener">Video</a>}
+        {publication.ppt_url && <a href={publication.ppt_url} target="_blank" rel="noopener">PPT</a>}
+        {publication.doi && <a href={`https://doi.org/${publication.doi}`} target="_blank" rel="noopener">DOI</a>}
+        <details class="bibtex-details">
+          <summary>BibTex +</summary>
+          <div class="bibtex-content">
+            <pre><code>{publication.bibtex}</code></pre>
+            <button type="button" data-copy-bibtex data-copy-value={publication.bibtex}>Copy BibTeX</button>
+          </div>
+        </details>
+      </div>
+    )}
+  </div>
+</article>

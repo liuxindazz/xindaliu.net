@@ -1,0 +1,27 @@
+name_en: "Xinda Liu"
+name_zh: "刘鑫达"
+lab_name: "XDLab"
+lab_tagline: "eXtended Reality & Digital Twin"
+role_en: "Assistant Professor"
+organization_en: "College of Computer Science, Northwest University"
+tagline_en: "AI Agents, Extended Reality, Human-Computer Interaction, and Digital Heritage"
+photo: "/profile.jpg"
+photo_alt: "Portrait of Xinda Liu"
+links:
+  - label: liuxinda@nwu.edu.cn
+    href: "mailto:liuxinda@nwu.edu.cn"
+    icon: "@"
+  - label: Google Scholar
+    href: "https://scholar.google.com/citations?user=1T5cFEcAAAAJ&hl=zh-CN"
+    icon: "G"
+interests:
+  - - Virtual Reality
+    - Augmented Reality
+    - Extended Reality
+    - Artificial Intelligence
+    - Human-AI Interaction
+  - - AI Evaluation
+    - Digital Twin
+    - Digital Heritage
+    - Intelligent Agriculture
+    - Industrial Assembly

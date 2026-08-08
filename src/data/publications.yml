@@ -1,0 +1,698 @@
+- id: gear-classical-paintings
+  title: "GEAR: Reconstruction of Classical Paintings via Geometry Grounding and Appearance Restitution"
+  authors:
+    - name: "Qinyu Zhang"
+      first_author: true
+    - name: "Xinda Liu"
+      corresponding_author: true
+    - name: "Yunchen Li"
+    - name: "Yunzhuo Liu"
+    - name: "Chenxi Hu"
+    - name: "Kang Li"
+    - name: "Guohua Geng"
+  venue: "ACM International Conference on Multimedia (ACM MM)"
+  year: 2026
+  thumbnail: "/thumbnails/gear-classical-paintings.png"
+  summary: "Accepted by ACM MM 2026. GEAR reconstructs classical paintings via geometry grounding and appearance restitution."
+  tags: ["Multimedia", "Painting Reconstruction"]
+  paper_url: "/papers/gear-classical-paintings.pdf"
+  video_url: ""
+  ppt_url: ""
+  bibtex: |-
+    @inproceedings{zhang2026gear,
+      title={GEAR: Reconstruction of Classical Paintings via Geometry Grounding and Appearance Restitution},
+      author={Zhang, Qinyu and Liu, Xinda and Li, Yunchen and Liu, Yunzhuo and Hu, Chenxi and Li, Kang and Geng, Guohua},
+      booktitle={Proceedings of the 34th ACM International Conference on Multimedia (ACM MM)},
+      year={2026}
+    }
+  selected: true
+- id: svg-to-dsvg-cybersickness
+  title: "From SVG to DSVG: Leveraging Foveal Visual Cues to Mitigate Cybersickness in Redirected Walking"
+  authors:
+    - name: "Xinda Liu"
+      first_author: true
+    - name: "Yongbo Tang"
+    - name: "Xiaoning Liu"
+    - name: "Pengbo Zhou"
+    - name: "Guohua Geng"
+  venue: "Computer Animation and Virtual Worlds"
+  year: 2026
+  thumbnail: "/thumbnails/svg-to-dsvg-cybersickness.png"
+  summary: "Published in Computer Animation and Virtual Worlds 37 (4), e70145 (2026). Foveated scene visualisation that mitigates cybersickness during redirected walking in VR."
+  paper_url: "/papers/svg-to-dsvg-cybersickness.pdf"
+  video_url: ""
+  ppt_url: ""
+  doi: "10.1002/cav.70145"
+  bibtex: |-
+    @article{liu2026dsvg,
+      title={From SVG to DSVG: Leveraging Foveal Visual Cues to Mitigate Cybersickness in Redirected Walking},
+      author={Xinda Liu and Yongbo Tang and Xiaoning Liu and Pengbo Zhou and Guohua Geng},
+      journal={Computer Animation and Virtual Worlds},
+      volume={37},
+      number={4},
+      pages={e70145},
+      year={2026},
+      doi={10.1002/cav.70145},
+      publisher={Wiley}
+    }
+  selected: true
+- id: knowledge-injected-prompt-tuning
+  title: "Knowledge-injected prompt tuning with semantic regularization for fine-grained image recognition"
+  authors:
+    - name: "Qinyu Zhang"
+      first_author: true
+    - name: "Xinda Liu"
+      corresponding_author: true
+    - name: "Qi Liu"
+    - name: "Pengbo Zhou"
+    - name: "Guohua Geng"
+  venue: "Knowledge-Based Systems"
+  year: 2026
+  thumbnail: "/thumbnails/knowledge-injected-prompt-tuning.png"
+  summary: "Published in Knowledge-Based Systems, 116115 (2026). Knowledge-injected prompt tuning with semantic regularization for fine-grained image recognition."
+  paper_url: "/papers/knowledge-injected-prompt-tuning.pdf"
+  video_url: ""
+  ppt_url: ""
+  doi: "10.1016/j.knosys.2026.116115"
+  bibtex: |-
+    @article{zhang2026knowledge,
+      title={Knowledge-injected prompt tuning with semantic regularization for fine-grained image recognition},
+      author={Qinyu Zhang and Xinda Liu and Qi Liu and Pengbo Zhou and Guohua Geng},
+      journal={Knowledge-Based Systems},
+      volume={346},
+      pages={116115},
+      year={2026},
+      doi={10.1016/j.knosys.2026.116115},
+      publisher={Elsevier}
+    }
+  selected: true
+- id: point-cloud-masked-autoencoder
+  title: "Attention-guided multi-scale local reconstruction for point clouds via masked autoencoder self-supervised learning"
+  authors:
+    - name: "Xin Cao"
+      first_author: true
+    - name: "Haoyu Wang"
+    - name: "Jiaxu Shi"
+    - name: "Linzhi Su"
+    - name: "Xinda Liu"
+    - name: "Kang Li"
+  venue: "Multimedia Systems"
+  year: 2026
+  thumbnail: "/thumbnails/point-cloud-masked-autoencoder.png"
+  summary: "Published in Multimedia Systems 32 (2), 109 (2026). Self-supervised masked-autoencoder reconstruction with attention-guided multi-scale local sampling for point cloud understanding."
+  paper_url: "/papers/point-cloud-masked-autoencoder.pdf"
+  video_url: ""
+  ppt_url: ""
+  doi: "10.1007/s00530-025-02165-x"
+  bibtex: |-
+    @article{cao2026attention,
+      title={Attention-guided multi-scale local reconstruction for point clouds via masked autoencoder self-supervised learning},
+      author={Xin Cao and Haoyu Wang and Jiaxu Shi and Linzhi Su and Xinda Liu and Kang Li},
+      journal={Multimedia Systems},
+      volume={32},
+      number={2},
+      pages={109},
+      year={2026},
+      doi={10.1007/s00530-025-02165-x},
+      publisher={Springer}
+    }
+  selected: true
+- id: structured-condensed-prompt
+  title: "Structured-condensed prompt tuning in vision-language models for fine-grained image recognition"
+  authors:
+    - name: "Xinda Liu"
+      first_author: true
+    - name: "Qinyu Zhang"
+    - name: "Weiqing Min"
+    - name: "Guohua Geng"
+    - name: "Shuqiang Jiang"
+  venue: "Pattern Recognition"
+  year: 2026
+  thumbnail: "/thumbnails/structured-condensed-prompt.png"
+  summary: "Published in Pattern Recognition, 113610 (2026). Structured-condensed prompt tuning in vision-language models for fine-grained image recognition."
+  paper_url: "/papers/structured-condensed-prompt.pdf"
+  video_url: ""
+  ppt_url: ""
+  doi: "10.1016/j.patcog.2026.113610"
+  bibtex: |-
+    @article{liu2026structured,
+      title={Structured-condensed prompt tuning in vision-language models for fine-grained image recognition},
+      author={Xinda Liu and Qinyu Zhang and Weiqing Min and Guohua Geng and Shuqiang Jiang},
+      journal={Pattern Recognition},
+      volume={179},
+      pages={113610},
+      year={2026},
+      doi={10.1016/j.patcog.2026.113610},
+      publisher={Elsevier}
+    }
+  selected: true
+- id: inswav-porcelain
+  title: "InSwAV: involution enhanced feature clustering and swapped assignments for porcelain relic microscopic image classification"
+  authors:
+    - name: "Yangyang Liu"
+      first_author: true
+    - name: "Jiatong Liu"
+    - name: "Xinda Liu"
+      corresponding_author: true
+    - name: "Guohua Geng"
+    - name: "Zhan Li"
+  venue: "npj Heritage Science"
+  year: 2026
+  thumbnail: "/thumbnails/inswav-porcelain.png"
+  summary: "Published in npj Heritage Science 14 (1), 117 (2026). InSwAV: involution-enhanced feature clustering and swapped assignments for porcelain relic microscopic image classification."
+  paper_url: "/papers/inswav-porcelain.pdf"
+  video_url: ""
+  ppt_url: ""
+  doi: "10.1038/s40494-026-02391-0"
+  bibtex: |-
+    @article{liu2026inswav,
+      title={InSwAV: involution enhanced feature clustering and swapped assignments for porcelain relic microscopic image classification},
+      author={Yangyang Liu and Jiatong Liu and Xinda Liu and Guohua Geng and Zhan Li},
+      journal={npj Heritage Science},
+      volume={14},
+      number={1},
+      pages={117},
+      year={2026},
+      doi={10.1038/s40494-026-02391-0},
+      publisher={Springer}
+    }
+  selected: true
+- id: hypergraph-ar-assembly
+  title: "From Structure to Semantics: Hypergraph-Based AR Assembly Guidance with LLM-Mediated Narration"
+  authors:
+    - name: "Xinda Liu"
+      first_author: true
+    - name: "Bowei Zhang"
+    - name: "Jiaju Xu"
+    - name: "Jian Wu"
+    - name: "Guohua Geng"
+    - name: "Lili Wang"
+  venue: "IEEE Transactions on Visualization and Computer Graphics (IEEE TVCG)"
+  year: 2026
+  thumbnail: "/thumbnails/hypergraph-ar-assembly.png"
+  summary: "Published in IEEE Transactions on Visualization and Computer Graphics (2026). Hypergraph-based AR assembly guidance with LLM-mediated narration."
+  paper_url: "/papers/hypergraph-ar-assembly.pdf"
+  video_url: ""
+  ppt_url: ""
+  doi: "10.1109/tvcg.2026.3679877"
+  bibtex: |-
+    @article{liu2026hypergraph,
+      title={From Structure to Semantics: Hypergraph-Based AR Assembly Guidance with LLM-Mediated Narration},
+      author={Xinda Liu and Bowei Zhang and Jiaju Xu and Jian Wu and Guohua Geng and Lili Wang},
+      journal={IEEE Transactions on Visualization and Computer Graphics},
+      volume={32},
+      number={5},
+      pages={4688--4698},
+      year={2026},
+      doi={10.1109/tvcg.2026.3679877},
+      publisher={IEEE}
+    }
+  selected: true
+- id: walking-in-the-wild
+  title: "Walking in the Wild: Safe and Natural Redirected Walking in Open Physical Spaces"
+  authors:
+    - name: "Xinda Liu"
+      first_author: true
+    - name: "Qinyu Zhang"
+    - name: "Guoqiang Yang"
+    - name: "Yunchen Li"
+    - name: "Jian Wu"
+    - name: "Guohua Geng"
+    - name: "Lili Wang"
+  venue: "IEEE Conference on Virtual Reality and 3D User Interfaces (IEEE VR)"
+  year: 2026
+  thumbnail: "/thumbnails/walking-in-the-wild.png"
+  summary: "Published at IEEE VR 2026, 707-717. Safe and natural redirected walking in open physical spaces."
+  paper_url: "/papers/walking-in-the-wild.pdf"
+  video_url: ""
+  ppt_url: ""
+  doi: "10.1109/vr67842.2026.00090"
+  bibtex: |-
+    @inproceedings{liu2026walking,
+      title={Walking in the Wild: Safe and Natural Redirected Walking in Open Physical Spaces},
+      author={Xinda Liu and Qinyu Zhang and Guoqiang Yang and Yunchen Li and Jian Wu and Guohua Geng and Lili Wang},
+      booktitle={IEEE Conference on Virtual Reality and 3D User Interfaces (IEEE VR)},
+      pages={707--717},
+      year={2026},
+      doi={10.1109/vr67842.2026.00090},
+      publisher={IEEE}
+    }
+  selected: true
+- id: blockchain-cultural-heritage
+  title: "Blockchain in digital cultural heritage resources: technological integration, consensus mechanisms, and future directions"
+  authors:
+    - name: "Xinda Liu"
+      first_author: true
+    - name: "FeiHao Dong"
+    - name: "Wuyang Shui"
+    - name: "Guohua Geng"
+  venue: "npj Heritage Science"
+  year: 2025
+  thumbnail: "/thumbnails/blockchain-cultural-heritage.png"
+  summary: "Published in npj Heritage Science 13 (1), 235 (2025). A review of blockchain integration with digital cultural heritage resources, covering consensus mechanisms and future research directions."
+  paper_url: "/papers/blockchain-cultural-heritage.pdf"
+  video_url: ""
+  ppt_url: ""
+  doi: "10.1038/s40494-025-01818-4"
+  bibtex: |-
+    @article{liu2025blockchain,
+      title={Blockchain in digital cultural heritage resources: technological integration, consensus mechanisms, and future directions},
+      author={Xinda Liu and FeiHao Dong and Wuyang Shui and Guohua Geng},
+      journal={npj Heritage Science},
+      volume={13},
+      number={1},
+      pages={235},
+      year={2025},
+      doi={10.1038/s40494-025-01818-4},
+      publisher={Springer}
+    }
+  selected: true
+- id: ai-pest-disease-recognition
+  title: "Solutions and challenges in AI-based pest and disease recognition"
+  authors:
+    - name: "Xinda Liu"
+      first_author: true
+    - name: "Qinyu Zhang"
+    - name: "Weiqing Min"
+    - name: "Guohua Geng"
+    - name: "Shuqiang Jiang"
+  venue: "Computers and Electronics in Agriculture"
+  year: 2025
+  thumbnail: "/thumbnails/ai-pest-disease-recognition.png"
+  summary: "Published in Computers and Electronics in Agriculture 238, 110775 (2025). A survey-style discussion of the solutions and open challenges in AI-based pest and disease recognition."
+  paper_url: "/papers/ai-pest-disease-recognition.pdf"
+  video_url: ""
+  ppt_url: ""
+  doi: "10.1016/j.compag.2025.110775"
+  bibtex: |-
+    @article{liu2025pest,
+      title={Solutions and challenges in AI-based pest and disease recognition},
+      author={Xinda Liu and Qinyu Zhang and Weiqing Min and Guohua Geng and Shuqiang Jiang},
+      journal={Computers and Electronics in Agriculture},
+      volume={238},
+      pages={110775},
+      year={2025},
+      doi={10.1016/j.compag.2025.110775},
+      publisher={Elsevier}
+    }
+  selected: true
+- id: cmff-point-cloud-completion
+  title: "CMFF: Cross-modal feature fusion network for robust point cloud completion"
+  authors:
+    - name: "Jian Gao"
+      first_author: true
+    - name: "Yuhe Zhang"
+    - name: "Pengbo Zhou"
+    - name: "Xinda Liu"
+    - name: "Longquan Yan"
+    - name: "Mingquan Zhou"
+    - name: "Guohua Geng"
+  venue: "Neural Networks"
+  year: 2025
+  thumbnail: "/thumbnails/cmff-point-cloud-completion.png"
+  summary: "Published in Neural Networks 192, 107930 (2025). A cross-modal feature fusion network for robust point cloud completion under partial observations."
+  paper_url: "/papers/cmff-point-cloud-completion.pdf"
+  video_url: ""
+  ppt_url: ""
+  doi: "10.1016/j.neunet.2025.107930"
+  bibtex: |-
+    @article{gao2025cmff,
+      title={CMFF: Cross-modal feature fusion network for robust point cloud completion},
+      author={Jian Gao and Yuhe Zhang and Pengbo Zhou and Xinda Liu and Longquan Yan and Mingquan Zhou and Guohua Geng},
+      journal={Neural Networks},
+      volume={192},
+      pages={107930},
+      year={2025},
+      doi={10.1016/j.neunet.2025.107930},
+      publisher={Elsevier}
+    }
+  selected: true
+- id: vr-cultural-heritage-cn
+  title: "文化遗产保护中虚拟现实技术研究进展"
+  authors:
+    - name: "刘鑫达"
+      first_author: true
+    - name: "李康"
+    - name: "耿国华"
+    - name: "周明全"
+  venue: "计算机辅助设计与图形学学报"
+  year: 2025
+  thumbnail: "/thumbnails/vr-cultural-heritage-cn.png"
+  summary: "发表于《计算机辅助设计与图形学学报》37 (4), 545-560 (2025)。综述文化遗产保护中虚拟现实技术的研究进展。"
+  paper_url: "/papers/vr-cultural-heritage-cn.pdf"
+  video_url: ""
+  ppt_url: ""
+  bibtex: |-
+    @article{liu2025vrheritageCN,
+      title={文化遗产保护中虚拟现实技术研究进展},
+      author={刘鑫达 and 李康 and 耿国华 and 周明全},
+      journal={计算机辅助设计与图形学学报},
+      volume={37},
+      number={4},
+      pages={545--560},
+      year={2025}
+    }
+  selected: true
+- id: porcelain-microscopic-gcn
+  title: "Multiple channel GCN with multiple directional Gaussian for porcelain microscopic image classification"
+  authors:
+    - name: "Xinda Liu"
+      first_author: true
+    - name: "Jinkai Zhen"
+    - name: "Yangyang Liu"
+    - name: "Guohua Geng"
+    - name: "Wuyang Shui"
+  venue: "npj Heritage Science"
+  year: 2025
+  thumbnail: "/thumbnails/porcelain-microscopic-gcn.png"
+  summary: "Published in npj Heritage Science 13 (1), 254 (2025). Multiple channel graph convolutional network with multiple directional Gaussian for porcelain microscopic image classification."
+  paper_url: "/papers/porcelain-microscopic-gcn.pdf"
+  video_url: ""
+  ppt_url: ""
+  doi: "10.1038/s40494-025-01716-9"
+  bibtex: |-
+    @article{liu2025porcelain,
+      title={Multiple channel GCN with multiple directional Gaussian for porcelain microscopic image classification},
+      author={Xinda Liu and Jinkai Zhen and Yangyang Liu and Guohua Geng and Wuyang Shui},
+      journal={npj Heritage Science},
+      volume={13},
+      number={1},
+      pages={254},
+      year={2025},
+      doi={10.1038/s40494-025-01716-9},
+      publisher={Springer}
+    }
+  selected: true
+- id: scene-aware-foveated-nerf
+  title: "Scene-aware foveated neural radiance fields"
+  authors:
+    - name: "Xuehuai Shi"
+      first_author: true
+    - name: "Lili Wang"
+    - name: "Xinda Liu"
+    - name: "Jian Wu"
+    - name: "Zhiwen Shao"
+  venue: "IEEE Transactions on Visualization and Computer Graphics (IEEE TVCG)"
+  year: 2024
+  thumbnail: "/thumbnails/scene-aware-foveated-nerf.png"
+  summary: "Published in IEEE TVCG 31 (9), 5039-5054 (2024). A scene-aware foveated rendering strategy for neural radiance fields."
+  paper_url: "/papers/scene-aware-foveated-nerf.pdf"
+  video_url: ""
+  ppt_url: ""
+  doi: "10.1109/TVCG.2024.3429416"
+  bibtex: |-
+    @article{shi2024foveated,
+      title={Scene-aware foveated neural radiance fields},
+      author={Xuehuai Shi and Lili Wang and Xinda Liu and Jian Wu and Zhiwen Shao},
+      journal={IEEE Transactions on Visualization and Computer Graphics},
+      volume={31},
+      number={9},
+      pages={5039--5054},
+      year={2024},
+      doi={10.1109/TVCG.2024.3429416},
+      publisher={IEEE}
+    }
+  selected: true
+- id: mixed-reality-scene-layout
+  title: "Real-scene-constrained virtual scene layout synthesis for mixed reality"
+  authors:
+    - name: "Runze Fan"
+      first_author: true
+    - name: "Lili Wang"
+    - name: "Xinda Liu"
+    - name: "Sio Kei Im"
+    - name: "Chan Tong Lam"
+  venue: "The Visual Computer"
+  year: 2024
+  thumbnail: "/thumbnails/mixed-reality-scene-layout.png"
+  summary: "Published in The Visual Computer 40 (9), 6319-6339 (2024). Virtual scene layout synthesis constrained by real-scene geometry for mixed reality applications."
+  paper_url: "/papers/mixed-reality-scene-layout.pdf"
+  video_url: ""
+  ppt_url: ""
+  doi: "10.1007/s00371-023-03167-4"
+  bibtex: |-
+    @article{fan2024mr,
+      title={Real-scene-constrained virtual scene layout synthesis for mixed reality},
+      author={Runze Fan and Lili Wang and Xinda Liu and Sio Kei Im and Chan Tong Lam},
+      journal={The Visual Computer},
+      volume={40},
+      number={9},
+      pages={6319--6339},
+      year={2024},
+      doi={10.1007/s00371-023-03167-4},
+      publisher={Springer}
+    }
+  selected: true
+- id: multi-granularity-hierarchical
+  title: "Multi-granularity sequence generation for hierarchical image classification"
+  authors:
+    - name: "Xinda Liu"
+      first_author: true
+    - name: "Lili Wang"
+  venue: "Computational Visual Media"
+  year: 2024
+  thumbnail: "/thumbnails/multi-granularity-hierarchical.png"
+  summary: "Published in Computational Visual Media 10 (2), 243-260 (2024). A multi-granularity sequence generation approach for hierarchical image classification."
+  paper_url: "/papers/multi-granularity-hierarchical.pdf"
+  video_url: ""
+  ppt_url: ""
+  doi: "10.1007/s41095-022-0332-2"
+  bibtex: |-
+    @article{liu2024granularity,
+      title={Multi-granularity sequence generation for hierarchical image classification},
+      author={Xinda Liu and Lili Wang},
+      journal={Computational Visual Media},
+      volume={10},
+      number={2},
+      pages={243--260},
+      year={2024},
+      doi={10.1007/s41095-022-0332-2},
+      publisher={Tsinghua University Press}
+    }
+  selected: true
+- id: vr-museum-guide
+  title: "Where Should a Virtual Guide Stand in a VR Museum?"
+  authors:
+    - name: "Xinda Liu"
+      first_author: true
+    - name: "Kun Jiang"
+    - name: "Jian Wu"
+    - name: "Lili Wang"
+    - name: "Guohua Geng"
+  venue: "International Conference on Extended Reality"
+  year: 2024
+  thumbnail: "/thumbnails/vr-museum-guide.png"
+  summary: "Published at the International Conference on Extended Reality (2024), 312-328. A study of virtual guide positioning in VR museums."
+  paper_url: "/papers/vr-museum-guide.pdf"
+  video_url: ""
+  ppt_url: ""
+  doi: "10.1007/978-981-96-3679-2_21"
+  bibtex: |-
+    @inproceedings{liu2024vrmuseum,
+      title={Where Should a Virtual Guide Stand in a VR Museum?},
+      author={Xinda Liu and Kun Jiang and Jian Wu and Lili Wang and Guohua Geng},
+      booktitle={International Conference on Extended Reality},
+      pages={312--328},
+      year={2024},
+      doi={10.1007/978-981-96-3679-2_21},
+      publisher={Springer}
+    }
+  selected: true
+- id: feature-suppressed-contrast
+  title: "Feature-suppressed contrast for self-supervised food pre-training"
+  authors:
+    - name: "Xinda Liu"
+      first_author: true
+    - name: "Yaohui Zhu"
+    - name: "Linhu Liu"
+    - name: "Jiang Tian"
+    - name: "Lili Wang"
+  venue: "ACM International Conference on Multimedia (ACM MM)"
+  year: 2023
+  thumbnail: "/thumbnails/feature-suppressed-contrast.png"
+  summary: "Published in ACM MM 2023, 4359-4367. A feature-suppressed contrastive learning approach for self-supervised food image pre-training."
+  paper_url: "/papers/feature-suppressed-contrast.pdf"
+  video_url: ""
+  ppt_url: ""
+  doi: "10.1145/3581783.3613756"
+  bibtex: |-
+    @inproceedings{liu2023contrast,
+      title={Feature-suppressed contrast for self-supervised food pre-training},
+      author={Xinda Liu and Yaohui Zhu and Linhu Liu and Jiang Tian and Lili Wang},
+      booktitle={ACM International Conference on Multimedia (ACM MM)},
+      pages={4359--4367},
+      year={2023},
+      doi={10.1145/3581783.3613756},
+      publisher={ACM}
+    }
+  selected: true
+- id: transformer-peak-suppression
+  title: "Transformer with peak suppression and knowledge guidance for fine-grained image recognition"
+  authors:
+    - name: "Xinda Liu"
+      first_author: true
+    - name: "Lili Wang"
+    - name: "Xiaoguang Han"
+  venue: "Neurocomputing"
+  year: 2022
+  thumbnail: "/thumbnails/transformer-peak-suppression.png"
+  summary: "Published in Neurocomputing 492, 137-149 (2022). A transformer architecture with peak suppression and knowledge guidance for fine-grained image recognition."
+  paper_url: "/papers/transformer-peak-suppression.pdf"
+  video_url: ""
+  ppt_url: ""
+  doi: "10.1016/j.neucom.2022.04.037"
+  bibtex: |-
+    @article{liu2022transformer,
+      title={Transformer with peak suppression and knowledge guidance for fine-grained image recognition},
+      author={Xinda Liu and Lili Wang and Xiaoguang Han},
+      journal={Neurocomputing},
+      volume={492},
+      pages={137--149},
+      year={2022},
+      doi={10.1016/j.neucom.2022.04.037},
+      publisher={Elsevier}
+    }
+  selected: true
+- id: distant-object-vr
+  title: "Distant object manipulation with adaptive gains in virtual reality"
+  authors:
+    - name: "Xiaolong Liu"
+      first_author: true
+    - name: "Lili Wang"
+    - name: "Shuai Luan"
+    - name: "Xuehuai Shi"
+    - name: "Xinda Liu"
+  venue: "2022 IEEE International Symposium on Mixed and Augmented Reality (ISMAR)"
+  year: 2022
+  thumbnail: "/thumbnails/distant-object-vr.png"
+  summary: "Published at the 2022 IEEE International Symposium on Mixed and Augmented Reality (ISMAR), 739-747. Adaptive-gain interaction techniques for distant object manipulation in virtual reality."
+  paper_url: "/papers/distant-object-vr.pdf"
+  video_url: ""
+  ppt_url: ""
+  doi: "10.1109/ismar55827.2022.00092"
+  bibtex: |-
+    @inproceedings{liu2022distant,
+      title={Distant object manipulation with adaptive gains in virtual reality},
+      author={Xiaolong Liu and Lili Wang and Shuai Luan and Xuehuai Shi and Xinda Liu},
+      booktitle={2022 IEEE International Symposium on Mixed and Augmented Reality (ISMAR)},
+      pages={739--747},
+      year={2022},
+      doi={10.1109/ismar55827.2022.00092},
+      publisher={IEEE}
+    }
+  selected: true
+- id: plant-disease-benchmark
+  title: "Plant disease recognition: A large-scale benchmark dataset and a visual region and loss reweighting approach"
+  authors:
+    - name: "Xinda Liu"
+      first_author: true
+    - name: "Weiqing Min"
+    - name: "Shuhuan Mei"
+    - name: "Lili Wang"
+    - name: "Shuqiang Jiang"
+  venue: "IEEE Transactions on Image Processing (IEEE TIP)"
+  year: 2021
+  thumbnail: "/thumbnails/plant-disease-benchmark.png"
+  summary: "Published in IEEE TIP 30, 2003-2015 (2021). A large-scale plant disease benchmark dataset and a visual region with loss reweighting approach."
+  paper_url: "/papers/plant-disease-benchmark.pdf"
+  video_url: ""
+  ppt_url: ""
+  doi: "10.1109/tip.2021.3049334"
+  bibtex: |-
+    @article{liu2021plant,
+      title={Plant disease recognition: A large-scale benchmark dataset and a visual region and loss reweighting approach},
+      author={Xinda Liu and Weiqing Min and Shuhuan Mei and Lili Wang and Shuqiang Jiang},
+      journal={IEEE Transactions on Image Processing},
+      volume={30},
+      pages={2003--2015},
+      year={2021},
+      doi={10.1109/tip.2021.3049334},
+      publisher={IEEE}
+    }
+  selected: true
+- id: supercook-recipe
+  title: "Being a supercook: Joint food attributes and multimodal content modeling for recipe retrieval and exploration"
+  authors:
+    - name: "Weiqing Min"
+      first_author: true
+    - name: "Shuqiang Jiang"
+    - name: "Jitao Sang"
+    - name: "Huayang Wang"
+    - name: "Xinda Liu"
+    - name: "Luis Herranz"
+  venue: "IEEE Transactions on Multimedia"
+  year: 2017
+  thumbnail: "/thumbnails/supercook-recipe.png"
+  summary: "Published in IEEE Transactions on Multimedia 19 (5), 1100-1113 (2017). Joint food attributes and multimodal content modelling for recipe retrieval and exploration."
+  paper_url: "/papers/supercook-recipe.pdf"
+  video_url: ""
+  ppt_url: ""
+  doi: "10.1109/tmm.2016.2639382"
+  bibtex: |-
+    @article{min2017supercook,
+      title={Being a supercook: Joint food attributes and multimodal content modeling for recipe retrieval and exploration},
+      author={Weiqing Min and Shuqiang Jiang and Jitao Sang and Huayang Wang and Xinda Liu and Luis Herranz},
+      journal={IEEE Transactions on Multimedia},
+      volume={19},
+      number={5},
+      pages={1100--1113},
+      year={2017},
+      doi={10.1109/tmm.2016.2639382},
+      publisher={IEEE}
+    }
+  selected: true
+- id: rgbd-scene-classification
+  title: "RGB-D scene classification via heterogeneous model fusion"
+  authors:
+    - name: "Xinda Liu"
+      first_author: true
+    - name: "Xueming Wang"
+    - name: "Shuqiang Jiang"
+  venue: "2016 IEEE International Conference on Image Processing (ICIP)"
+  year: 2016
+  thumbnail: "/thumbnails/rgbd-scene-classification.png"
+  summary: "Published at the 2016 IEEE International Conference on Image Processing (ICIP), 499-503. Heterogeneous model fusion for RGB-D scene classification."
+  paper_url: "/papers/rgbd-scene-classification.pdf"
+  video_url: ""
+  ppt_url: ""
+  doi: "10.1109/icip.2016.7532407"
+  bibtex: |-
+    @inproceedings{liu2016rgbd,
+      title={RGB-D scene classification via heterogeneous model fusion},
+      author={Xinda Liu and Xueming Wang and Shuqiang Jiang},
+      booktitle={2016 IEEE International Conference on Image Processing (ICIP)},
+      pages={499--503},
+      year={2016},
+      doi={10.1109/icip.2016.7532407},
+      publisher={IEEE}
+    }
+  selected: true
+
+
+- id: nwu-journal-prompt-learning
+  title: "面向非遗美术图像分类的提示学习方法"
+  authors:
+    - name: "张秦瑜"
+      first_author: true
+    - name: "刘鑫达"
+      corresponding_author: true
+    - name: "鲁倬铭"
+    - name: "周明全"
+  venue: "西北大学学报(自然科学版)"
+  year: 2025
+  thumbnail: "/thumbnails/nwu-journal-prompt-learning.png"
+  summary: "发表于《西北大学学报(自然科学版)》55 (1), 106-117 (2025)。面向非遗美术图像分类的提示学习方法。"
+  paper_url: "/papers/nwu-journal-prompt-learning.pdf"
+  video_url: ""
+  ppt_url: ""
+  bibtex: |-
+    @article{zhang2025nwujournal,
+      title={面向非遗美术图像分类的提示学习方法},
+      author={张秦瑜 and 刘鑫达 and 鲁倬铭 and 周明全},
+      journal={西北大学学报(自然科学版)},
+      volume={55},
+      number={1},
+      pages={106--117},
+      year={2025}
+    }
+  selected: true

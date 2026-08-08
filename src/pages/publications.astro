@@ -1,0 +1,37 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import PublicationCard from '../components/PublicationCard.astro';
+import { publications } from '../lib/data';
+
+// Only the last three years get their own year header; everything older is
+// collapsed into a single "Before <year>" group.
+const currentYear = new Date().getFullYear();
+const boundary = currentYear - 3; // 2023 -> recent years are > 2023
+const recentYears = [...new Set(publications.map((publication) => publication.year))]
+  .filter((year) => year > boundary)
+  .sort((a, b) => b - a);
+const olderPublications = publications.filter((publication) => publication.year <= boundary);
+---
+
+<MainLayout title="Publications" description="Publications by Xinda Liu.">
+  <div class="page-stack">
+    <div class="publication-groups">
+      {recentYears.map((year) => (
+        <section class="panel publication-year" data-year-group={year} aria-labelledby={`year-${year}`}>
+          <header><h2 id={`year-${year}`}>{year}</h2></header>
+          <div class="publication-list">
+            {publications.filter((publication) => publication.year === year).map((publication) => <PublicationCard publication={publication} />)}
+          </div>
+        </section>
+      ))}
+      {olderPublications.length > 0 && (
+        <section class="panel publication-year" data-year-group="before" aria-labelledby="year-before">
+          <header><h2 id="year-before">Before {boundary}</h2></header>
+          <div class="publication-list">
+            {olderPublications.map((publication) => <PublicationCard publication={publication} />)}
+          </div>
+        </section>
+      )}
+    </div>
+  </div>
+</MainLayout>

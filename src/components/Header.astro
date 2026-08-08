@@ -1,0 +1,59 @@
+---
+import { profile, site } from '../lib/data';
+
+interface Props {
+  currentPath?: string;
+  labBrand?: boolean;
+}
+
+const { currentPath = '/', labBrand = false } = Astro.props;
+const normalize = (value: string) => value !== '/' ? value.replace(/\/$/, '') : value;
+const current = normalize(currentPath);
+const pathFromHref = (href: string) => normalize(href.split('#')[0] || '/');
+const isActive = (href: string) => pathFromHref(href) === '/' ? current === '/' : current.startsWith(pathFromHref(href));
+---
+
+<header class="site-header" aria-label="Site navigation">
+  <a class="brand-mark" href="/" aria-label="Go to homepage">
+    <span class="brand-initials" aria-hidden="true">{labBrand ? 'XD' : 'XL'}</span>
+    <span class="brand-copy">
+      <strong>{labBrand ? profile.lab_name : profile.name_en}</strong>
+      <small>{labBrand ? profile.lab_tagline : profile.role_en}</small>
+    </span>
+  </a>
+
+  <nav class="desktop-nav" aria-label="Main navigation">
+    {site.navigation.map((item) => (
+      <a
+        href={item.href}
+        class:list={[isActive(item.href) && !item.external_asset && 'active']}
+        aria-current={isActive(item.href) && !item.external_asset ? 'page' : undefined}
+        target={item.external_asset ? '_blank' : undefined}
+        rel={item.external_asset ? 'noopener' : undefined}
+      >
+        <span>{item.label_en}</span>
+      </a>
+    ))}
+  </nav>
+
+  <details class="mobile-nav">
+    <summary aria-label="Open navigation menu"><span></span><span></span><span></span></summary>
+    <nav aria-label="Mobile navigation">
+      {site.navigation.map((item) => (
+        <a
+          href={item.href}
+          class:list={[isActive(item.href) && !item.external_asset && 'active']}
+          aria-current={isActive(item.href) && !item.external_asset ? 'page' : undefined}
+        >
+          <span>{item.label_en}</span>
+        </a>
+      ))}
+    </nav>
+  </details>
+</header>
+
+<script>
+  document.querySelectorAll('.mobile-nav a').forEach((link) => {
+    link.addEventListener('click', () => link.closest('details')?.removeAttribute('open'));
+  });
+</script>

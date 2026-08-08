@@ -1,0 +1,21 @@
+:root {
+  --ink: #273344;
+  --ink-deep: #172334;
+  --navy: #17324d;
+  --muted: #647386;
+  --gold: #9f7434;
+  --bronze: #866441;
+  --terracotta: #9c6950;
+  --page: #f5f3ee;
+  --paper: #ffffff;
+  --line: #e5dfd6;
+  --line-strong: #d5ccbf;
+  --soft-blue: #edf3f7;
+  --soft-gold: #f5efe5;
+  --radius-lg: 24px;
+  --radius-md: 18px;
+  --radius-sm: 12px;
+  --shadow: 0 18px 48px rgba(23, 39, 57, 0.07);
+  --serif: Georgia, "Times New Roman", "Noto Serif SC", "Songti SC", SimSun, serif;
+  --sans: Inter, "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+}

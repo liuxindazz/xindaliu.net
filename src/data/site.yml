@@ -1,0 +1,20 @@
+title: "Xinda Liu | Northwest University"
+site_name: "Xinda Liu — Academic Homepage"
+description: "Xinda Liu is a faculty member at Northwest University. His research focuses on AI agents, extended reality, human-computer interaction, 3D vision, and digital heritage."
+url: "https://xindaliu.net"
+og_image: ""
+keywords:
+  - Xinda Liu
+  - Northwest University
+  - AI Agent
+  - Extended Reality
+  - Human-Computer Interaction
+  - 3D Vision
+  - Digital Heritage
+  - Academic Homepage
+navigation:
+  - label_en: About
+    href: /
+  - label_en: Publications
+    href: /publications
+footer: "© 2026 Xinda Liu. Northwest University."

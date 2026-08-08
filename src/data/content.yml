@@ -1,0 +1,31 @@
+about:
+  lead: >-
+    I am an Assistant Professor at <a href="https://cs.nwu.edu.cn/" target="_blank" rel="noopener">College of Computer Science</a>, <a href="https://www.nwu.edu.cn/" target="_blank" rel="noopener">Northwest University</a>.
+    I received my Ph.D. in 2023 from the School of Computer Science and Engineering at Beihang University, where I conducted research at <a href="https://vrlab.buaa.edu.cn/" target="_blank" rel="noopener">the National Key Laboratory for Virtual Reality Technology and Systems</a> under the supervision of <a href="https://liliwang.net/" target="_blank" rel="noopener">Prof. Lili Wang</a>.
+    From 2015 to 2016, I was a visiting student at the <a href="https://ict.cas.cn/jssgk/zzjg/kyxt/znxnzdsys/js/" target="_blank" rel="noopener">Institute of Computing Technology</a>, Chinese Academy of Sciences, under the supervision of <a href="https://ict.cas.cn/sourcedb/cn/jssrck/200909/t20090917_2496647.html" target="_blank" rel="noopener">Prof. Shuqiang Jiang</a>.
+    In 2023, I joined the <a href="https://cs.nwu.edu.cn/info/1052/1890.htm" target="_blank" rel="noopener">Intelligent Information Perception and Processing and Virtual Reality Visualization Research Team</a> at the National-Local Joint Engineering Research Center for Cultural Heritage Digitization.
+  body:
+    - >-
+      My research focuses on AI-empowered extended reality, with particular interests in cultural heritage revitalization, intelligent industrial assembly, and human–AI interaction in immersive environments. I have published more than 20 papers in leading international journals and conferences, including IEEE Transactions on Visualization and Computer Graphics (TVCG), IEEE Transactions on Multimedia (TMM), IEEE Conference on Virtual Reality and 3D User Interfaces (IEEE VR), and ACM Multimedia (ACM MM). More than 10 of these publications were authored as the first or corresponding author.
+    - >-
+      I am currently leading research projects funded by the National Natural Science Foundation of China Young Scientists Fund (Category C), the National Key Research and Development Program of China, the Shaanxi Provincial Department of Science and Technology, and the National Key Laboratory for Virtual Reality Technology and Systems. I also serve as an Executive Committee Member of the China Computer Federation Technical Committee on Virtual Reality and Visualization (CCF-TCVRV).
+admissions:
+  graduate: >-
+    团队长期开展人工智能与扩展现实交叉领域的研究，招收、培养学术型和专业型硕士研究生。主要研究方向包括虚拟现实与增强现实、人工智能赋能的扩展现实、人机智能协同、计算机视觉与三维场景理解，以及相关技术在数字文化遗产、智能装配等场景中的应用。团队重视学生的科研兴趣和个性化发展，将根据学生的知识背景、能力特点与职业规划确定方向并提供指导。欢迎对科研有热情、做事认真踏实、具备主动学习能力和创造力的同学通过邮件联系。
+  undergraduate: >-
+    长期欢迎西北大学及其他高校的优秀本科生参与科研训练。研究内容可涵盖文献调研、算法实现、实验系统开发、用户研究与论文写作等。对于暂时缺少相关研究基础，但对人工智能、虚拟现实、计算机视觉或数字文化遗产感兴趣，并愿意持续投入的同学，同样欢迎联系。
+research_news:
+  - date: "2026/07"
+    text: "One paper is accepted for ACM Multimedia 2026."
+  - date: "2026/03"
+    text: "One paper is accepted for Pattern Recognition."
+  - date: "2026/02"
+    text: "One paper is accepted for npj Heritage Science."
+  - date: "2025/11"
+    text: "One paper is accepted as a conference paper for IEEE Virtual Reality 2026."
+  - date: "2025/11"
+    text: "One paper is accepted as an IEEE TVCG paper for IEEE Virtual Reality 2026."
+  - date: "2025/06"
+    text: "Two papers are accepted for npj Heritage Science."
+  - date: "2025/01"
+    text: "One paper is accepted for Journal of Computer-Aided Design & Computer Graphics."

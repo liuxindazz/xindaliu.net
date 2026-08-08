@@ -1,0 +1,23 @@
+{
+  "name": "xinda-liu-academic-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro check && astro build",
+    "preview": "astro preview",
+    "check": "astro check"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "3.7.3",
+    "astro": "5.18.2",
+    "js-yaml": "4.1.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.10",
+    "@types/js-yaml": "4.0.9",
+    "typescript": "5.9.3"
+  }
+}

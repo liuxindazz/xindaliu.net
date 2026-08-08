@@ -1,0 +1,35 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import SectionHeader from '../components/SectionHeader.astro';
+import { loadYaml } from '../lib/data';
+
+type Category = { title_en: string; summary_en: string; items: Array<{ title_en: string; detail: string }> };
+const teaching = loadYaml<Category>('teaching.yml');
+const service = loadYaml<Category>('service.yml');
+---
+
+<MainLayout title="Teaching" description={teaching.summary_en}>
+  <div class="page-stack">
+    <header class="page-hero">
+      <p class="eyebrow">TEACHING</p>
+      <h1>{teaching.title_en}</h1>
+      <p>{teaching.summary_en}</p>
+    </header>
+    {[teaching, service].map((category) => (
+      <section class="panel service-section">
+        <SectionHeader eyebrow={category.title_en.toUpperCase()} title={category.title_en} description={category.summary_en} />
+        <div class="service-list">
+          {category.items.map((item, index) => (
+            <article>
+              <span>{String(index + 1).padStart(2, '0')}</span>
+              <div>
+                <h2>{item.title_en}</h2>
+                <p>{item.detail}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+</MainLayout>

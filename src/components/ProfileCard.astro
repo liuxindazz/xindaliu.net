@@ -1,0 +1,54 @@
+---
+import { profile } from '../lib/data';
+
+interface Props {
+  compact?: boolean;
+}
+
+const { compact = false } = Astro.props;
+---
+
+<section class:list={['profile-card', compact && 'profile-card--compact']} aria-labelledby="profile-name">
+  {profile.photo ? (
+    <img class="profile-photo" src={profile.photo} alt={profile.photo_alt} width="520" height="624" loading="eager" />
+  ) : (
+      <div class="profile-placeholder" role="img" aria-label={profile.photo_alt}>
+        <span class="profile-monogram">XL</span>
+        <small>PHOTO · To be replaced</small>
+      </div>
+  )}
+
+  <div class="profile-heading">
+    <h1 id="profile-name">{profile.name_en}</h1>
+    {compact && profile.name_zh && (
+      <p class="profile-name-zh">
+        <a href="https://cs.nwu.edu.cn/info/1085/1604.htm" target="_blank" rel="noopener">{profile.name_zh}</a>
+      </p>
+    )}
+    <p class="profile-role">{profile.role_en}</p>
+    <p class="profile-org">{profile.organization_en}</p>
+    {!compact && profile.tagline_en && <p class="profile-tagline">{profile.tagline_en}</p>}
+  </div>
+
+  <nav class="profile-links" aria-label="Academic profiles and contact">
+    {profile.links.map((link) => (
+      <a href={link.href} target={link.href.startsWith('http') || link.href.endsWith('.pdf') ? '_blank' : undefined} rel="noopener">
+        {link.icon && (
+          <span class="link-icon" aria-hidden="true">{link.icon}</span>
+        )}
+        <span class="link-label">{link.label}</span>
+      </a>
+    ))}
+  </nav>
+
+  <div class="profile-interests">
+    <h2>Research Interests</h2>
+    <div class="profile-interests-grid">
+      {profile.interests.map((column) => (
+        <ul>
+          {column.map((interest) => <li>{interest}</li>)}
+        </ul>
+      ))}
+    </div>
+  </div>
+</section>

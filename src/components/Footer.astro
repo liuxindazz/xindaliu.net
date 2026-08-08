@@ -1,0 +1,20 @@
+---
+import { site, profile } from '../lib/data';
+
+interface Props {
+  compact?: boolean;
+}
+
+const { compact = false } = Astro.props;
+---
+
+<footer class:list={['site-footer', compact && 'site-footer--compact']}>
+  <div>
+    <p>{site.footer}</p>
+    {!compact && <p>Xinda Liu · {profile.role_en}</p>}
+  </div>
+  <nav aria-label="Footer links">
+    {profile.links.map((link) => <a href={link.href}>{link.label}</a>)}
+  </nav>
+  {!compact && site.content_notice && <p class="content-notice">{site.content_notice}</p>}
+</footer>

@@ -1,0 +1,67 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import PublicationCard from '../components/PublicationCard.astro';
+import { content, publications, profile } from '../lib/data';
+
+const CCF_A_VENUES = [
+  'IEEE Transactions on Visualization and Computer Graphics',
+  'IEEE Conference on Virtual Reality',
+  'IEEE VR',
+  'IEEE Transactions on Multimedia',
+  'IEEE Transactions on Image Processing',
+  'ACM International Conference on Multimedia',
+  'Proceedings of the.*ACM.*Multimedia',
+];
+
+const isFirstAuthor = (p: typeof publications[number]) =>
+  p.authors.length > 0 && p.authors[0].name === 'Xinda Liu';
+
+const isCorrespondingAuthor = (p: typeof publications[number]) =>
+  p.authors.some((a) => a.name === 'Xinda Liu' && a.corresponding_author);
+
+const isCCFA = (p: typeof publications[number]) =>
+  CCF_A_VENUES.some((v) => new RegExp(v, 'i').test(p.venue));
+
+const featuredPublications = publications
+  .filter((p) => (isFirstAuthor(p) || isCorrespondingAuthor(p)) && isCCFA(p))
+  .sort((a, b) => b.year - a.year);
+---
+
+<MainLayout title="About" description={`${profile.name_en} — ${profile.role_en}. ${content.about.lead.replace(/<[^>]*>/g, '')}`}>
+  <div class="home-final">
+    <section class="panel academic-profile-panel" aria-labelledby="academic-profile-title">
+      <h1 id="academic-profile-title">ACADEMIC PROFILE</h1>
+      <div class="academic-profile-copy">
+        <p set:html={content.about.lead}></p>
+        {content.about.body.map((paragraph) => <p>{paragraph}</p>)}
+      </div>
+    </section>
+
+    <section class="panel admission-panel" lang="zh-CN" aria-labelledby="admission-title">
+      <h2 id="admission-title">招生信息</h2>
+      <div class="admission-copy">
+        <p><strong>研究生招生：</strong>{content.admissions.graduate}</p>
+        <p><strong>本科生科研： </strong>{content.admissions.undergraduate}</p>
+      </div>
+    </section>
+
+    <section class="panel research-news-panel" aria-labelledby="research-news-title">
+      <h2 id="research-news-title">RESEARCH NEWS</h2>
+      <ul class="research-news-list">
+        {content.research_news.map((item) => (
+          <li><time>{item.date}</time><span>{item.text}</span></li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="panel selected-publications-panel" aria-labelledby="selected-publications-title">
+      <header class="compact-section-heading">
+        <h2 id="selected-publications-title">SELECTED PUBLICATIONS</h2>
+        <a href="/publications">View All <span aria-hidden="true">→</span></a>
+      </header>
+      <div class="publication-list publication-list--compact">
+        {featuredPublications.map((publication) => <PublicationCard publication={publication} compact />)}
+      </div>
+    </section>
+  </div>
+</MainLayout>
