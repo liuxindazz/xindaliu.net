@@ -27,7 +27,6 @@ export type ProfileData = {
   lab_name?: string;
   lab_tagline?: string;
   role_en: string;
-  role_zh: string;
   organization_en: string;
   tagline_en: string;
   photo: string;
