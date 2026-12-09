@@ -3,6 +3,8 @@ import MainLayout from '../layouts/MainLayout.astro';
 import PublicationCard from '../components/PublicationCard.astro';
 import { content, publications, profile } from '../lib/data';
 
+const researchNews = [...content.research_news].sort((a, b) => b.date.localeCompare(a.date));
+
 const CCF_A_VENUES = [
   'IEEE Transactions on Visualization and Computer Graphics',
   'IEEE Conference on Virtual Reality',
@@ -49,7 +51,7 @@ const featuredPublications = publications
     <section class="panel research-news-panel" aria-labelledby="research-news-title">
       <h2 id="research-news-title">RESEARCH NEWS</h2>
       <ul class="research-news-list">
-        {content.research_news.map((item) => (
+        {researchNews.map((item) => (
           <li><time>{item.date}</time><span>{item.text}</span></li>
         ))}
       </ul>
