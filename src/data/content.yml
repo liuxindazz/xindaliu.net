@@ -15,6 +15,8 @@ admissions:
   undergraduate: >-
     长期欢迎西北大学及其他高校的优秀本科生参与科研训练。研究内容可涵盖文献调研、算法实现、实验系统开发、用户研究与论文写作等。对于暂时缺少相关研究基础，但对人工智能、虚拟现实、计算机视觉或数字文化遗产感兴趣，并愿意持续投入的同学，同样欢迎联系。
 research_news:
+  - date: "2026/11"
+    text: "Two papers are accepted for IEEE Virtual Reality 2027."
   - date: "2026/07"
     text: "One paper is accepted for ACM Multimedia 2026."
   - date: "2026/03"
