@@ -26,7 +26,7 @@ const olderPublications = publications.filter((publication) => publication.year 
       ))}
       {olderPublications.length > 0 && (
         <section class="panel publication-year" data-year-group="before" aria-labelledby="year-before">
-          <header><h2 id="year-before">Before {boundary}</h2></header>
+          <header><h2 id="year-before">{boundary} and earlier</h2></header>
           <div class="publication-list">
             {olderPublications.map((publication) => <PublicationCard publication={publication} />)}
           </div>

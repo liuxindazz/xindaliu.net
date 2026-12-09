@@ -27,6 +27,7 @@ export type ProfileData = {
   lab_name?: string;
   lab_tagline?: string;
   role_en: string;
+  role_zh: string;
   organization_en: string;
   tagline_en: string;
   photo: string;
@@ -39,17 +40,18 @@ export type Publication = {
   id: string;
   title: string;
   authors: Array<{ name: string; first_author?: boolean; corresponding_author?: boolean }>;
+  status?: 'Accepted';
   venue: string;
   year: number;
-  thumbnail: string;
-  summary: string;
-  tags: string[];
+  thumbnail?: string;
+  summary?: string;
+  tags?: string[];
   paper_url?: string;
   video_url?: string;
   ppt_url?: string;
   doi?: string;
-  bibtex: string;
-  selected: boolean;
+  bibtex?: string;
+  selected?: boolean;
 };
 
 export type ContentData = {

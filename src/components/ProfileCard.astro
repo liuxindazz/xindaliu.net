@@ -25,7 +25,7 @@ const { compact = false } = Astro.props;
         <a href="https://cs.nwu.edu.cn/info/1085/1604.htm" target="_blank" rel="noopener">{profile.name_zh}</a>
       </p>
     )}
-    <p class="profile-role">{profile.role_en}</p>
+    <p class="profile-role">{profile.role_en} · <span lang="zh-CN">{profile.role_zh}</span></p>
     <p class="profile-org">{profile.organization_en}</p>
     {!compact && profile.tagline_en && <p class="profile-tagline">{profile.tagline_en}</p>}
   </div>

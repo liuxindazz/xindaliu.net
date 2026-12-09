@@ -1,3 +1,15 @@
+- id: task-context-support
+  title: "Task-Context Support for Sustained Human–Agent Collaboration in Virtual Reality"
+  venue: "IEEE VR 2027"
+  year: 2027
+  status: Accepted
+  authors: []
+- id: beyond-question-answering
+  title: "Beyond Question Answering: Proactive and Heuristic Human–Agent Interaction in Virtual Museum Exploration"
+  venue: "IEEE VR 2027"
+  year: 2027
+  status: Accepted
+  authors: []
 - id: gear-classical-paintings
   title: "GEAR: Reconstruction of Classical Paintings via Geometry Grounding and Appearance Restitution"
   authors:

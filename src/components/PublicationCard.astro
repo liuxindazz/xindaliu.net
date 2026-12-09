@@ -35,26 +35,26 @@ const isMe = (name: string) => name === 'Xinda Liu' || name === '刘鑫达';
   </div>
 
   <div class="publication-content">
-    <div class="publication-kicker"><span>{publication.venue}</span><time>{publication.year}</time></div>
+    <div class="publication-kicker"><span>{publication.venue}{publication.status && ` · ${publication.status}`}</span><time>{publication.year}</time></div>
     <h3>{publication.title}</h3>
-    <p class="authors">
+    {publication.authors.length > 0 && <p class="authors">
       {publication.authors.map((author, index) => (
         <><span class:list={[isMe(author.name) && 'profile-author']}>{author.name}</span>{author.corresponding_author && <sup class="corresponding-mark" title="Corresponding Author" aria-label="Corresponding Author">✉</sup>}{index < publication.authors.length - 1 && ', '}</>
       ))}
-    </p>
-    {!compact && (
+    </p>}
+    {!compact && (publication.paper_url || publication.video_url || publication.ppt_url || publication.doi || publication.bibtex) && (
       <div class="publication-actions" aria-label="Publication resources">
         {publication.paper_url && <a href={publication.paper_url} target="_blank" rel="noopener">PDF</a>}
         {publication.video_url && <a href={publication.video_url} target="_blank" rel="noopener">Video</a>}
         {publication.ppt_url && <a href={publication.ppt_url} target="_blank" rel="noopener">PPT</a>}
         {publication.doi && <a href={`https://doi.org/${publication.doi}`} target="_blank" rel="noopener">DOI</a>}
-        <details class="bibtex-details">
+        {publication.bibtex && <details class="bibtex-details">
           <summary>BibTex +</summary>
           <div class="bibtex-content">
             <pre><code>{publication.bibtex}</code></pre>
             <button type="button" data-copy-bibtex data-copy-value={publication.bibtex}>Copy BibTeX</button>
           </div>
-        </details>
+        </details>}
       </div>
     )}
   </div>

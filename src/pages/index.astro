@@ -42,6 +42,7 @@ const featuredPublications = publications
       <div class="admission-copy">
         <p><strong>研究生招生：</strong>{content.admissions.graduate}</p>
         <p><strong>本科生科研： </strong>{content.admissions.undergraduate}</p>
+        <a href={profile.links.find((link) => link.href.startsWith('mailto:'))?.href}>邮件联系刘老师</a>
       </div>
     </section>
 
