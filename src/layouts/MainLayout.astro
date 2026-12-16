@@ -53,20 +53,30 @@ const fullTitle = title === site.title ? title : `${title} · ${site.title}`;
     </div>
     <div class="copy-status" aria-live="polite" aria-atomic="true"></div>
     <script>
+      const status = document.querySelector<HTMLElement>('.copy-status');
+      let statusTimeout: number | undefined;
+      const showCopyStatus = (message: string) => {
+        if (!status) return;
+        window.clearTimeout(statusTimeout);
+        status.textContent = message;
+        statusTimeout = window.setTimeout(() => {
+          status.textContent = '';
+        }, 3000);
+      };
+
       document.addEventListener('click', async (event) => {
         const button = (event.target as HTMLElement).closest<HTMLButtonElement>('[data-copy-bibtex]');
         if (!button) return;
         const details = button.closest<HTMLElement>('.bibtex-details');
         const codeEl = details?.querySelector('code');
         const value = (codeEl?.textContent ?? button.dataset.copyValue ?? '').replace(/\s+$/,'');
-        const status = document.querySelector<HTMLElement>('.copy-status');
         try {
           await navigator.clipboard.writeText(value);
           button.textContent = 'Copied';
-          if (status) status.textContent = 'BibTeX copied to clipboard';
+          showCopyStatus('BibTeX copied to clipboard');
           window.setTimeout(() => button.textContent = 'Copy BibTeX', 1800);
         } catch {
-          if (status) status.textContent = 'Copy failed, please select the BibTeX text manually';
+          showCopyStatus('Copy failed, please select the BibTeX text manually');
         }
       });
     </script>
