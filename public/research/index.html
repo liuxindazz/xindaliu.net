@@ -36,7 +36,7 @@ h1 span{font-size:.53em;margin-left:10px;letter-spacing:.04em;white-space:nowrap
 .lead h2{font-size:clamp(46px,5vw,64px);line-height:1;color:var(--ink)}
 .lead p{font:normal clamp(22px,2.3vw,29px)/1.32 var(--serif);letter-spacing:-.01em;text-wrap:pretty}
 .lead em{color:var(--gold)}
-.grid,.end{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 4%}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 4%}
 article{border-top:1px solid var(--line);padding-top:20px}
 .media{display:flex;aspect-ratio:3.08;overflow:hidden;align-items:center;justify-content:center}
 .media img{display:block;width:100%;height:100%;object-fit:cover}
@@ -52,11 +52,6 @@ li+li{margin-top:15px}
 small{display:block;font-size:13px;letter-spacing:.025em;color:var(--gold);font-weight:600;margin:0 0 4px}
 article li a{font:normal 19px/1.4 var(--serif);text-decoration-color:#9ba6af;text-underline-offset:.16em;text-wrap:pretty}
 .all{margin:34px 0 46px;text-align:right;font-size:16px}
-.end{border-top:1px solid var(--ink);padding:32px 0 46px;font-size:16px;color:var(--muted)}
-.end h2{font-size:28px;margin-bottom:18px;color:var(--ink)}
-.end p{line-height:1.9;margin-bottom:12px}
-.end li{display:grid;grid-template-columns:76px 1fr;gap:12px}
-time{color:var(--gold);font-variant-numeric:tabular-nums}
 footer{border-top:1px solid var(--line);border-bottom:none;font-size:14px;color:var(--muted)}
 @media(max-width:890px){
 #about{grid-template-columns:114px 1fr;gap:10px 24px}
@@ -75,7 +70,7 @@ h1{font-size:31px;margin-bottom:6px}
 h1 span{margin-left:3px}
 .profile p{font-size:14px;line-height:1.5}
 .links{grid-column:1/-1;font-size:14px}
-.lead,.grid,.end{grid-template-columns:1fr}
+.lead,.grid{grid-template-columns:1fr}
 .lead{gap:16px;padding:26px 0}
 .lead p{font-size:22px}
 .lead h2{font-size:44px}
@@ -134,14 +129,6 @@ h1{font-size:28px}
  </article></div>
 <div class="all"><a href="https://xindaliu.net/publications/">View all publications</a></div>
 </section>
-<div class="end">
-<section><h2>Admissions</h2><p lang="zh-CN">团队长期开展人工智能与扩展现实交叉领域的研究，招收、培养学术型和专业型硕士研究生。长期欢迎西北大学及其他高校的优秀本科生参与科研训练。</p><a href="mailto:liuxinda@nwu.edu.cn" lang="zh-CN">邮件联系我</a></section>
-<section><h2>Research News</h2><ul>
-<li><time datetime="2026-11">2026/11</time><span>Two papers are accepted for IEEE Virtual Reality 2027.</span></li>
-<li><time datetime="2026-07">2026/07</time><span>One paper is accepted for ACM Multimedia 2026.</span></li>
-<li><time datetime="2026-03">2026/03</time><span>One paper is accepted for Pattern Recognition.</span></li>
-</ul></section>
-</div>
 </main>
 <footer><span>© 2026 Xinda Liu. Northwest University.</span><a href="#top">Back to top</a></footer>
 </body></html>
