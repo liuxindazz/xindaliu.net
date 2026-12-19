@@ -16,7 +16,7 @@ function paper(id: string, venue: string) {
 const abilities = [
   {
     id: 'perception',
-    name: 'Perception',
+    name: 'Extending Human Perception',
     heading: 'Seeing beyond a single viewpoint',
     lead: 'How can we see a side of an object that the original image never shows?',
     examples: [{
@@ -34,7 +34,7 @@ const abilities = [
   },
   {
     id: 'judgment',
-    name: 'Judgment',
+    name: 'Extending Human Cognition',
     heading: 'Deciding what to do next',
     lead: 'At a workbench, the next step depends on what fits. In a museum, it depends on what interests you. How much guidance helps you make your own choice?',
     examples: [{
@@ -61,7 +61,7 @@ const abilities = [
   },
   {
     id: 'action',
-    name: 'Action',
+    name: 'Extending Human Action',
     heading: 'Moving freely in shared spaces',
     lead: 'How can you keep walking toward a virtual destination when someone crosses your path in the physical world?',
     examples: [{
@@ -76,7 +76,7 @@ const abilities = [
   }
 ];
 ---
-<MainLayout title="Research" description="Intelligent XR extends human perception, judgment and action through digital cultural heritage, AR assembly, human–agent interaction and redirected walking.">
+<MainLayout title="Research" description="Intelligent XR extends human perception, cognition and action through digital cultural heritage, AR assembly, human–agent interaction and redirected walking.">
   <meta slot="head" name="robots" content="noindex,nofollow" />
   <div class="page-stack research">
     <section class="panel introduction" aria-labelledby="research-title">
@@ -148,6 +148,9 @@ const abilities = [
   li { font: 16px/1.55 var(--serif); color: var(--navy); }
   li + li { margin-top: 10px; }
   li span { color: #785735; font: 600 13px/1.5 var(--sans); margin-left: .35em; }
+  @media(max-width: 880px) {
+    .topics { flex-direction: column; align-items: flex-start; }
+  }
   @media(max-width: 767px) {
     .research { gap: 20px; }
     .panel { padding: 24px 20px; }
@@ -155,7 +158,6 @@ const abilities = [
     .label { font-size: 16px; margin-bottom: 8px; }
     .chinese { font-size: 18px; }
     p { font-size: 16px; }
-    .topics { column-gap: 16px; }
     .topics a { font-size: 14px; }
     .study { grid-template-columns: minmax(0, 1fr); gap: 14px; }
     li span { display: block; margin: 3px 0 0; }
