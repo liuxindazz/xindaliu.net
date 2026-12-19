@@ -5,28 +5,19 @@ import { content, publications, profile } from '../lib/data';
 
 const researchNews = [...content.research_news].sort((a, b) => b.date.localeCompare(a.date));
 
-const CCF_A_VENUES = [
-  'IEEE Transactions on Visualization and Computer Graphics',
-  'IEEE Conference on Virtual Reality',
-  'IEEE VR',
-  'IEEE Transactions on Multimedia',
-  'IEEE Transactions on Image Processing',
-  'ACM International Conference on Multimedia',
-  'Proceedings of the.*ACM.*Multimedia',
+const featuredPublicationIds = [
+  'task-context-support',
+  'beyond-question-answering',
+  'gear-classical-paintings',
+  'hypergraph-ar-assembly',
+  'walking-in-the-wild',
 ];
 
-const isFirstAuthor = (p: typeof publications[number]) =>
-  p.authors.length > 0 && p.authors[0].name === 'Xinda Liu';
-
-const isCorrespondingAuthor = (p: typeof publications[number]) =>
-  p.authors.some((a) => a.name === 'Xinda Liu' && a.corresponding_author);
-
-const isCCFA = (p: typeof publications[number]) =>
-  CCF_A_VENUES.some((v) => new RegExp(v, 'i').test(p.venue));
-
-const featuredPublications = publications
-  .filter((p) => (isFirstAuthor(p) || isCorrespondingAuthor(p)) && isCCFA(p))
-  .sort((a, b) => b.year - a.year);
+const featuredPublications = featuredPublicationIds.map((id) => {
+  const publication = publications.find((entry) => entry.id === id);
+  if (!publication) throw new Error(`Missing featured publication: ${id}`);
+  return publication;
+});
 ---
 
 <MainLayout title="About" description={`${profile.name_en} — ${profile.role_en}. ${content.about.lead.replace(/<[^>]*>/g, '')}`}>
