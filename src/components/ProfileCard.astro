@@ -42,13 +42,19 @@ const { compact = false } = Astro.props;
   </nav>
 
   <div class="profile-interests">
-    <h2>Research Interests</h2>
-    <div class="profile-interests-grid">
-      {profile.interests.map((column) => (
-        <ul>
-          {column.map((interest) => <li>{interest}</li>)}
-        </ul>
-      ))}
+    <div>
+      <h2>Research Interests</h2>
+      <ul>
+        {profile.interests.map((interest, index) => (
+          <li>{index === 0 ? <strong>{interest}</strong> : interest}</li>
+        ))}
+      </ul>
+    </div>
+    <div>
+      <h2>Application Domains</h2>
+      <ul>
+        {profile.application_domains.map((domain) => <li>{domain}</li>)}
+      </ul>
     </div>
   </div>
 </section>

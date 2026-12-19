@@ -80,10 +80,8 @@ button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-v
 .profile-links a:hover { background: var(--soft-gold); color: var(--ink-deep); }
 .link-icon { display: grid; place-items: center; width: 23px; height: 23px; border: 1px solid var(--line-strong); border-radius: 50%; color: var(--bronze); font-size: .7rem; font-weight: 750; }
 .profile-interests { margin-top: 17px; padding: 17px 5px 5px; border-top: 1px solid var(--line); }
-.profile-interests h2 { margin: 0 0 10px; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; }
-.profile-interests ul, .tag-list { display: flex; flex-wrap: wrap; gap: 7px; padding: 0; margin: 0; list-style: none; }
-.profile-interests li, .tag-list li { padding: 3px 8px; border: 1px solid var(--line); border-radius: 6px; background: #fafbfc; color: var(--muted); font-size: .67rem; line-height: 1.5; }
-.profile-interests-grid ul + ul { margin-top: 7px; }
+.tag-list { display: flex; flex-wrap: wrap; gap: 7px; padding: 0; margin: 0; list-style: none; }
+.tag-list li { padding: 3px 8px; border: 1px solid var(--line); border-radius: 6px; background: #fafbfc; color: var(--muted); font-size: .67rem; line-height: 1.5; }
 
 /* ===== Header / navigation ===== */
 .site-header {
@@ -425,6 +423,8 @@ body {
 }
 
 .profile-interests {
+  display: grid;
+  gap: 14px;
   padding: 18px 18px 16px;
   border: 1px solid rgba(213, 204, 191, .78);
   border-radius: 18px;
@@ -432,14 +432,29 @@ body {
 }
 
 .profile-interests h2 {
-  margin-bottom: 14px;
+  margin: 0 0 7px;
   color: var(--ink-deep);
   font-size: .92rem;
   letter-spacing: .01em;
   text-transform: none;
 }
 
-.profile-interests li,
+.profile-interests ul {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--muted);
+  font-size: .85rem;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+
+.profile-interests strong {
+  color: var(--navy);
+}
+
 .tag-list li {
   padding: 5px 10px;
   border: 1px solid rgba(213, 204, 191, .92);
@@ -1250,16 +1265,6 @@ body {
     margin-top: 12px;
   }
 
-  .profile-card--compact .profile-interests-grid {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 7px;
-  }
-
-  .profile-card--compact .profile-interests-grid ul {
-    display: contents;
-  }
-
   .site-header {
     top: 8px;
     margin-bottom: 24px;
@@ -1267,6 +1272,12 @@ body {
 
   .home-final > .panel {
     padding-inline: clamp(24px, 5vw, 38px) !important;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 1200px) {
+  .profile-interests {
+    grid-template-columns: 3fr 2fr;
   }
 }
 

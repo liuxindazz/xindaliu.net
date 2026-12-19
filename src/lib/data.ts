@@ -32,7 +32,8 @@ export type ProfileData = {
   photo: string;
   photo_alt: string;
   links: Array<{ label: string; href: string; icon: string }>;
-  interests: string[][];
+  interests: string[];
+  application_domains: string[];
 };
 
 export type Publication = {

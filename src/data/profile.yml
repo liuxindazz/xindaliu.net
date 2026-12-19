@@ -15,13 +15,11 @@ links:
     href: "https://scholar.google.com/citations?user=1T5cFEcAAAAJ&hl=zh-CN"
     icon: "G"
 interests:
-  - - Virtual Reality
-    - Augmented Reality
-    - Extended Reality
-    - Artificial Intelligence
-    - Human-AI Interaction
-  - - AI Evaluation
-    - Digital Twin
-    - Digital Heritage
-    - Intelligent Agriculture
-    - Industrial Assembly
+  - Intelligent Extended Reality
+  - Human–AI Interaction
+  - Spatial Computing
+  - Visual Perception and Scene Understanding
+application_domains:
+  - Digital Heritage
+  - Industrial Assembly
+  - Intelligent Agriculture
