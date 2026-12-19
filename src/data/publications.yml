@@ -2,14 +2,26 @@
   title: "Task-Context Support for Sustained Human–Agent Collaboration in Virtual Reality"
   venue: "IEEE Conference on Virtual Reality and 3D User Interfaces (IEEE VR)"
   year: 2027
-  status: Accepted
-  authors: []
+  authors:
+    - name: "Xinda Liu"
+      first_author: true
+    - name: "Bowei Zhang"
+    - name: "Jiahao Li"
+    - name: "Xuehuai Shi"
+    - name: "Kang Li"
 - id: beyond-question-answering
   title: "Beyond Question Answering: Proactive and Heuristic Human–Agent Interaction in Virtual Museum Exploration"
   venue: "IEEE Conference on Virtual Reality and 3D User Interfaces (IEEE VR)"
   year: 2027
-  status: Accepted
-  authors: []
+  authors:
+    - name: "Bowei Zhang"
+      first_author: true
+    - name: "Juan Sun"
+    - name: "Xinda Liu"
+      corresponding_author: true
+    - name: "Tianren Luo"
+    - name: "Xiaoning Liu"
+    - name: "Kang Li"
 - id: gear-classical-paintings
   title: "GEAR: Reconstruction of Classical Paintings via Geometry Grounding and Appearance Restitution"
   authors:
