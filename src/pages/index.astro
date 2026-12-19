@@ -35,7 +35,7 @@ const featuredPublications = publications
       <h1 id="academic-profile-title">ACADEMIC PROFILE</h1>
       <div class="academic-profile-copy">
         <p set:html={content.about.lead}></p>
-        {content.about.body.map((paragraph) => <p>{paragraph}</p>)}
+        {content.about.body.map((paragraph) => <p set:html={paragraph}></p>)}
       </div>
     </section>
 
@@ -68,3 +68,9 @@ const featuredPublications = publications
     </section>
   </div>
 </MainLayout>
+
+<style>
+  .home-final > .academic-profile-panel {
+    height: auto;
+  }
+</style>
