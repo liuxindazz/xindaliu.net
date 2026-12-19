@@ -1,0 +1,162 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import { publications } from '../lib/data';
+
+function paper(id: string, venue: string) {
+  const work = publications.find((entry) => entry.id === id);
+  if (!work) throw new Error(`Missing research reference: ${id}`);
+  const accepted = work.status === 'Accepted' || work.summary?.startsWith('Accepted by ');
+  return {
+    title: work.title,
+    href: work.paper_url || `/publications/#year-${work.year}`,
+    label: [venue, work.year].join(' ') + (accepted ? ' · Accepted' : '') + (work.paper_url ? ' · PDF' : '')
+  };
+}
+
+const abilities = [
+  {
+    id: 'perception',
+    name: 'Perception',
+    heading: 'Seeing beyond a single viewpoint',
+    lead: 'How can we see a side of an object that the original image never shows?',
+    examples: [{
+      title: 'Digital cultural heritage',
+      text: 'A painted sleeve gives us only a few clues about how it curves around an arm. GEAR turns a single classical painting into a plausible 3D model. Viewers can move around the figure and compare the reconstructed views with the artist’s original lines and colors.',
+      images: [
+        { file: 'paintings', alt: 'Five figures in classical paintings' },
+        { file: 'reconstructions', alt: 'The corresponding 3D reconstructions by GEAR' }
+      ],
+      caption: 'Paintings above, 3D reconstructions below',
+      page: 8,
+      figure: '5a, c',
+      papers: [paper('gear-classical-paintings', 'ACM MM')]
+    }]
+  },
+  {
+    id: 'judgment',
+    name: 'Judgment',
+    heading: 'Deciding what to do next',
+    lead: 'At a workbench, the next step depends on what fits. In a museum, it depends on what interests you. How much guidance helps you make your own choice?',
+    examples: [{
+      title: 'AR assembly',
+      text: 'A worker needs to know which parts fit together and in what order. Our AR system models these dependencies and uses a language model to explain each step. In a study with 24 participants, the new assembly model reduced errors and completion time. Adding narration further eased mental effort.',
+      images: [{ file: 'assembly', alt: 'A person assembling a model vehicle with AR guidance' }],
+      caption: 'Guidance at the workbench',
+      page: 1,
+      figure: '1',
+      papers: [paper('hypergraph-ar-assembly', 'IEEE TVCG')]
+    }, {
+      title: 'Human–agent collaboration in VR',
+      text: 'A museum visitor might pause because they need help or because a detail caught their eye. We study how a virtual guide can follow the visitor’s activity over time, offer a timely hint, and leave the choice of what to explore with the visitor.',
+      images: [{ file: 'virtual-guide', alt: 'Visitors and virtual guides in the 2024 VR museum study' }],
+      caption: 'Virtual guide study, 2024',
+      page: 12,
+      figure: '5',
+      papers: [
+        paper('task-context-support', 'IEEE VR'),
+        paper('beyond-question-answering', 'IEEE VR'),
+        paper('vr-museum-guide', 'International Conference on Extended Reality')
+      ]
+    }]
+  },
+  {
+    id: 'action',
+    name: 'Action',
+    heading: 'Moving freely in shared spaces',
+    lead: 'How can you keep walking toward a virtual destination when someone crosses your path in the physical world?',
+    examples: [{
+      title: 'Redirected walking',
+      text: 'Our system tracks moving obstacles and subtly adjusts how a physical step translates into movement in VR. This lets walkers steer around others while continuing toward their virtual goal. In user studies, participants had to stop and reset their position less often than with conventional redirected walking.',
+      images: [{ file: 'walking', alt: 'Two people wearing VR headsets in an outdoor walking study' }],
+      caption: 'Walking in a shared outdoor space',
+      page: 7,
+      figure: '6c',
+      papers: [paper('walking-in-the-wild', 'IEEE VR')]
+    }]
+  }
+];
+---
+<MainLayout title="Research" description="Intelligent XR extends human perception, judgment and action through digital cultural heritage, AR assembly, human–agent interaction and redirected walking.">
+  <meta slot="head" name="robots" content="noindex,nofollow" />
+  <div class="page-stack research">
+    <section class="panel introduction" aria-labelledby="research-title">
+      <h2 class="label" id="research-title">Research · Intelligent XR</h2>
+      <p class="motto">Intelligent XR gives people superpowers.</p>
+      <p class="chinese" lang="zh-CN">智能XR让人变成超人</p>
+      <p class="lead">I study how extended reality (XR) can turn machine intelligence into human capabilities. My goal is to expand what people can perceive, help them make their own decisions, and give them more freedom to act.</p>
+      <nav class="topics" aria-label="Human capabilities">
+        {abilities.map(({ id, name }) => <a href={`#${id}`}>{name}</a>)}
+      </nav>
+    </section>
+    {abilities.map(({ id, name, heading, lead, examples }) => (
+      <section class="panel capability" id={id} aria-labelledby={`${id}-title`}>
+        <h2 id={`${id}-title`}><span class="label">{name}</span>{heading}</h2>
+        <p class="lead">{lead}</p>
+        {examples.map(({ title, text, images, caption, figure, page, papers }) => {
+          const figurePaper = papers.find((entry) => entry.href.endsWith('.pdf'));
+          if (!figurePaper) throw new Error(`Missing figure source: ${title}`);
+          return (
+          <article>
+            <div class="study">
+              <figure>
+                <a href={`${figurePaper.href}#page=${page}`} aria-label={`View figure ${figure} in ${figurePaper.title} (PDF)`}>
+                  {images.map(({ file, alt }) => <img src={`/research/${file}.jpg`} alt={alt} />)}
+                </a>
+                <figcaption>{caption} · Fig. {figure}</figcaption>
+              </figure>
+              <div>
+                <h3>{title}</h3>
+                <p>{text}</p>
+              </div>
+            </div>
+            <ul aria-label={`Papers on ${title}`}>
+              {papers.map(({ title, href, label }) => (
+                <li><a href={href}>{title}</a> <span>{label}</span></li>
+              ))}
+            </ul>
+          </article>
+          );
+        })}
+      </section>
+    ))}
+    <a class="all" href="/publications/">View all publications</a>
+  </div>
+</MainLayout>
+
+<style>
+  .research { gap: 30px; }
+  .panel { min-width: 0; scroll-margin-top: 105px; }
+  h2, h3, p, figure, ul { margin: 0; }
+  h2, .motto { font: 500 clamp(26px, 2.35vw, 34px)/1.23 var(--serif); color: var(--ink-deep); text-wrap: balance; }
+  .label { display: block; margin-bottom: 12px; font: 700 18px/1.35 var(--sans); letter-spacing: 1.65px; text-transform: uppercase; color: var(--bronze); }
+  .introduction .label { font-size: 22px; }
+  .motto { font-size: clamp(28px, 2.65vw, 39px); }
+  .chinese { color: var(--bronze); font: 500 20px/1.5 var(--serif); margin-top: 6px; letter-spacing: .04em; }
+  p { font: 400 17px/1.68 var(--serif); }
+  .lead { margin-top: 12px; }
+  .topics { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 22px; margin-top: 16px; }
+  .topics a, .all { font: 600 15px/1.7 var(--sans); color: var(--navy); }
+  .all { justify-self: end; }
+  article { border-top: 1px solid var(--line-strong); margin-top: 21px; padding-top: 21px; }
+  .study { display: grid; grid-template-columns: 36% minmax(0, 1fr); gap: 22px; }
+  figure a, img { display: block; width: 100%; }
+  figure a { background: var(--paper); }
+  figcaption { margin-top: 7px; color: #526174; font: 400 13px/1.45 var(--sans); }
+  h3 { color: var(--navy); font: 650 18px/1.35 var(--sans); margin-bottom: 6px; }
+  ul { padding: 0; list-style: none; margin-top: 14px; }
+  li { font: 16px/1.55 var(--serif); color: var(--navy); }
+  li + li { margin-top: 10px; }
+  li span { color: #785735; font: 600 13px/1.5 var(--sans); margin-left: .35em; }
+  @media(max-width: 767px) {
+    .research { gap: 20px; }
+    .panel { padding: 24px 20px; }
+    .introduction .label { font-size: 18px; }
+    .label { font-size: 16px; margin-bottom: 8px; }
+    .chinese { font-size: 18px; }
+    p { font-size: 16px; }
+    .topics { column-gap: 16px; }
+    .topics a { font-size: 14px; }
+    .study { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+    li span { display: block; margin: 3px 0 0; }
+  }
+</style>

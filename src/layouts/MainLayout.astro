@@ -40,6 +40,7 @@ const fullTitle = title === site.title ? title : `${title} · ${site.title}`;
     <meta name="twitter:card" content={site.og_image ? 'summary_large_image' : 'summary'} />
     <link rel="canonical" href={canonicalURL} />
     <title>{fullTitle}</title>
+    <slot name="head" />
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
