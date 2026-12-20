@@ -5,7 +5,7 @@ import { publications } from '../lib/data';
 function paper(id: string, venue: string) {
   const work = publications.find((entry) => entry.id === id);
   if (!work) throw new Error(`Missing research reference: ${id}`);
-  const accepted = work.status === 'Accepted' || work.summary?.startsWith('Accepted by ');
+  const accepted = work.status === 'Accepted';
   return {
     title: work.title,
     href: work.paper_url || `/publications/#year-${work.year}`,
