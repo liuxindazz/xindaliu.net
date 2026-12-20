@@ -9,10 +9,7 @@ interface Props {
 const { currentPath = '/', labBrand = false } = Astro.props;
 const normalize = (value: string) => value !== '/' ? value.replace(/\/$/, '') : value;
 const current = normalize(currentPath);
-// Keep the preview link local to the research page.
-const navigation = current === '/research'
-  ? [...site.navigation.slice(0, 1), { label_en: 'Research', href: '/research/' }, ...site.navigation.slice(1)]
-  : site.navigation;
+const navigation = site.navigation;
 const pathFromHref = (href: string) => normalize(href.split('#')[0] || '/');
 const isActive = (href: string) => pathFromHref(href) === '/' ? current === '/' : current.startsWith(pathFromHref(href));
 ---
